@@ -6,7 +6,7 @@
 
 | Deadline | Expected Progress |
 |----------|----------|
-| Midterm  Meeting | Half of Everything Works |
+| Midterm  Meeting | Half of Everything Works OR Everything Half Works |
 | Final Demo | Everything Works |
 
 # Weekly Status Updates
