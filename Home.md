@@ -13,7 +13,7 @@
 
 | W/C | Aims | Results |
 |-----|------|---------|
-| Nov 7 | Read [Kinect Fusion Paper](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ismar2011.pdf); Study TSDF Slides; Decide on code overview ; Implement Data Parser |  |
+| Nov 7 | Read [Kinect Fusion Paper](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ismar2011.pdf); Study TSDF Slides; Decide on code overview; Implement Data Parser |  |
 | Nov 14 | | |
 | Nov 21 | Midterm Meeting this week? | |
 | Nov 28 | | |
