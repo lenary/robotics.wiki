@@ -4,10 +4,10 @@
 
 # Intermediate Results
 
-| Deadline | Progress |
+| Deadline | Expected Progress |
 |----------|----------|
-| Midterm  Meeting | ??? |
-| Final Demo | ??? |
+| Midterm  Meeting | Half of Everything Works |
+| Final Demo | Everything Works |
 
 # Weekly Status Updates
 
@@ -15,7 +15,7 @@
 |-----|------|---------|
 | Nov 7 | Read [Kinect Fusion Paper](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ismar2011.pdf); Study TSDF Slides; Decide on code overview; Implement Data Parser |  |
 | Nov 14 | | |
-| Nov 21 | Midterm Meeting this week? | |
+| Nov 21 | Midterm Meeting Nov 21 and 22 | |
 | Nov 28 | | |
 | Dec 5 | | |
 | Dec 12 | Have the Demo Ready for Dec 14 |  |
@@ -25,4 +25,3 @@
 - [CARMEN](http://carmen.sourceforge.net/home.html)
 - [Radish Datasets](http://cres.usc.edu/radishrepository/view-all.php)
 - [Intel Lab Dataset](http://cres.usc.edu/radishrepository/view-one.php?name=intel_lab)
-- 
