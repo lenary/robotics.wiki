@@ -6,8 +6,8 @@
 
 | Deadline | Expected Progress |
 |----------|----------|
-| Midterm  Meeting | Half of Everything Works OR Everything Half Works |
-| Final Demo | Everything Works |
+| Midterm  Meeting | Mapping (only) using Corrected Path and Scans to create SDF Map |
+| Final Demo | SLAM using Uncorrected Path and Scans to create SDF Map |
 
 # Weekly Status Updates
 
