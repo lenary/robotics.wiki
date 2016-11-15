@@ -22,6 +22,14 @@
 
 # Links
 
+- [Datasets with corrected paths](http://www.ipb.uni-bonn.de/datasets/)
 - [CARMEN](http://carmen.sourceforge.net/home.html)
 - [Radish Datasets](http://cres.usc.edu/radishrepository/view-all.php)
 - [Intel Lab Dataset](http://cres.usc.edu/radishrepository/view-one.php?name=intel_lab)
+
+# Papers
+
+- [Kinect Fusion](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ismar2011.pdf)
+- [Reliable Kinect-based Navigation in Large Indoor Environments](https://www.microsoft.com/en-us/research/publication/reliable-kinect-based-navigation-in-large-indoor-environments/)
+- [A Generalized 2D and 3D Multi-Sensor Data Integration Approach based on Signed Distance Functions for Multi-Modal Robotic Mapping](https://www.researchgate.net/publication/267694565_A_Generalized_2D_and_3D_Multi-Sensor_Data_Integration_Approach_based_on_Signed_Distance_Functions_for_Multi-Modal_Robotic_Mapping)
+- [A Volumetric Method for Building Complex Models from Range Images](http://graphics.stanford.edu/papers/volrange/volrange.pdf)
