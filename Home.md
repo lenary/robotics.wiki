@@ -13,8 +13,8 @@
 
 | W/C | Aims | Results |
 |-----|------|---------|
-| Nov 7 | Read [Kinect Fusion Paper](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ismar2011.pdf); Study TSDF Slides; Decide on code overview; Implement Data Parser |  |
-| Nov 14 | | |
+| Nov 7 | Read [Kinect Fusion Paper](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ismar2011.pdf); Study TSDF Slides; Decide on code overview; Implement Data Parser | Papers read; parser coded |
+| Nov 14 | Implement Local and Global TSDF for corrected log data | Local and Global TSDF working (with some assumptions) |
 | Nov 21 | Midterm Meeting Nov 21 and 22 | |
 | Nov 28 | | |
 | Dec 5 | | |
