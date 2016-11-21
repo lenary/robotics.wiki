@@ -33,3 +33,11 @@
 - [Reliable Kinect-based Navigation in Large Indoor Environments](https://www.microsoft.com/en-us/research/publication/reliable-kinect-based-navigation-in-large-indoor-environments/)
 - [A Generalized 2D and 3D Multi-Sensor Data Integration Approach based on Signed Distance Functions for Multi-Modal Robotic Mapping](https://www.researchgate.net/publication/267694565_A_Generalized_2D_and_3D_Multi-Sensor_Data_Integration_Approach_based_on_Signed_Distance_Functions_for_Multi-Modal_Robotic_Mapping)
 - [A Volumetric Method for Building Complex Models from Range Images](http://graphics.stanford.edu/papers/volrange/volrange.pdf)
+
+# Images
+
+TSDF Seattle (without pose estimation)
+![](https://raw.githubusercontent.com/wiki/lenary/robotics/seattle-surfaces.png)
+
+TSDF Freiburg (without pose estimation)
+![](https://raw.githubusercontent.com/wiki/lenary/robotics/freiburg101-surfaces.png)
