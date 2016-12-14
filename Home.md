@@ -1,3 +1,7 @@
+# Project Report
+
+[Project Final Report](https://docs.google.com/a/cs.washington.edu/document/d/1Uq1AYS2wcPR9o4cpGFcIc2SzdZ6xb9qvxUPs8CIpAQE/edit?usp=sharing)
+
 # Project Synopsis
 
 [Kinect Fusion](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ismar2011.pdf), in 2D, on a dataset (or datasets) from the [Radish Repository](http://cres.usc.edu/radishrepository/view-all.php). Implemented in Python with numPy/sciPy, including parsing from Carmen encoded data, and rendering the maps to png/gif.
